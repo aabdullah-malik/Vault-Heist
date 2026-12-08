@@ -30,3 +30,19 @@
 *.exe
 *.out
 *.app
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.pdb
+*.ilk
+*.user
+
+# Game save files (personal progress)
+campaign_save.txt
+endless_save.txt
+vault_settings.txt
+escape_campaign_save.txt
+escape_settings.txt
