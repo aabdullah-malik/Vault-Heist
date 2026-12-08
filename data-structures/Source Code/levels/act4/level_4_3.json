@@ -1,0 +1,20 @@
+{
+  "id": "4.3",
+  "title": "Extract the Greatest Treasure",
+  "act": 4,
+  "structure": "MAX_HEAP",
+  "challenge": "HEAP_EXTRACT",
+  "seed": 26403,
+  "difficulty": 3,
+  "objective": "Repeatedly extract the maximum and maintain the active heap.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "extractions": 3,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 9,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

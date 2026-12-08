@@ -1,0 +1,23 @@
+{
+  "id": "4.2",
+  "title": "Repair the Security Locks",
+  "act": 4,
+  "structure": "MAX_HEAP",
+  "challenge": "HEAP_REPAIR",
+  "seed": 26402,
+  "difficulty": 2,
+  "objective": "Repair a deliberately disturbed heap using sift-down or sift-up.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "requiredOperations": [
+    "SIFT_DOWN",
+    "SIFT_UP"
+  ],
+  "generation": {
+    "enabled": true,
+    "nodeCount": 10,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

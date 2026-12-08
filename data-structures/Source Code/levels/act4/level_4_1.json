@@ -1,0 +1,20 @@
+{
+  "id": "4.1",
+  "title": "Activate the Vault",
+  "act": 4,
+  "structure": "MAX_HEAP",
+  "challenge": "HEAP_BUILD",
+  "seed": 26401,
+  "difficulty": 1,
+  "objective": "Build a valid Max Heap using bottom-up heap construction.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "buildMethod": "BOTTOM_UP",
+  "generation": {
+    "enabled": true,
+    "nodeCount": 8,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1.3",
+  "title": "The Alarm Spreads Upward",
+  "act": 1,
+  "structure": "BINARY_TREE",
+  "challenge": "HEIGHT_DIAMETER",
+  "seed": 26103,
+  "difficulty": 3,
+  "objective": "Calculate every chest height (leaf = 1), then the diameter in edges.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "heightConvention": "NODES",
+  "diameterConvention": "EDGES",
+  "generation": {
+    "enabled": true,
+    "nodeCount": 15,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

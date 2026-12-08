@@ -1,0 +1,19 @@
+{
+  "id": "3.2",
+  "title": "Manual Repair: Single Rotations",
+  "act": 3,
+  "structure": "AVL",
+  "challenge": "AVL_SINGLE_ROTATIONS",
+  "seed": 26302,
+  "difficulty": 2,
+  "objective": "Repair two LL and two RR cases generated from this seed.",
+  "maxHints": 1,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 3,
+    "scenarioCount": 4,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

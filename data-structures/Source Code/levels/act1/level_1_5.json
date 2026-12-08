@@ -1,0 +1,20 @@
+{
+  "id": "1.5",
+  "title": "Mirror the Vault",
+  "act": 1,
+  "structure": "BINARY_TREE",
+  "challenge": "INVERT_TREE",
+  "seed": 26105,
+  "difficulty": 5,
+  "objective": "Invert an irregular vault bottom-up; only nodes with children require swaps.",
+  "maxHints": 1,
+  "timeLimit": 0,
+  "allowAuto": false,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 15,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

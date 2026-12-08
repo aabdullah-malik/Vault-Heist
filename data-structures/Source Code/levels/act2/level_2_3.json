@@ -1,0 +1,19 @@
+{
+  "id": "2.3",
+  "title": "Steal and Collapse",
+  "act": 2,
+  "structure": "BST",
+  "challenge": "BST_DELETE",
+  "seed": 26203,
+  "difficulty": 3,
+  "objective": "Delete the specified keys; identify leaf, one-child, and two-child cases.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 9,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

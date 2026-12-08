@@ -1,0 +1,19 @@
+{
+  "id": "2.2",
+  "title": "Stash Loot",
+  "act": 2,
+  "structure": "BST",
+  "challenge": "BST_INSERT",
+  "seed": 26202,
+  "difficulty": 2,
+  "objective": "Choose the correct search path and insert the new key.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 7,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

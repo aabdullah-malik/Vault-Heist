@@ -1,0 +1,19 @@
+{
+  "id": "2.1",
+  "title": "Search Heist",
+  "act": 2,
+  "structure": "BST",
+  "challenge": "BST_SEARCH",
+  "seed": 26201,
+  "difficulty": 1,
+  "objective": "Navigate the BST to find the target key.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 9,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

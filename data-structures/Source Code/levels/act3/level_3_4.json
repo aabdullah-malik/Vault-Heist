@@ -1,0 +1,19 @@
+{
+  "id": "3.4",
+  "title": "Auto Mode and Prediction",
+  "act": 3,
+  "structure": "AVL",
+  "challenge": "AVL_PREDICT_INSERT",
+  "seed": 26304,
+  "difficulty": 4,
+  "objective": "Predict the rotation before each seeded AVL insertion.",
+  "maxHints": 1,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 17,
+    "scenarioCount": 4,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

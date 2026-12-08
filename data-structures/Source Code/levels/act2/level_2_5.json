@@ -1,0 +1,19 @@
+{
+  "id": "2.5",
+  "title": "Boss: The Lazy Architect",
+  "act": 2,
+  "structure": "BST",
+  "challenge": "BST_DEGENERATION",
+  "seed": 26205,
+  "difficulty": 5,
+  "objective": "Search the skewed BST and observe the cost of degeneration.",
+  "maxHints": 1,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 10,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2.4",
+  "title": "Range Raid",
+  "act": 2,
+  "structure": "BST",
+  "challenge": "BST_RANGE",
+  "seed": 26204,
+  "difficulty": 4,
+  "objective": "Collect all keys in the inclusive range while pruning skipped subtrees.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 13,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "4.4",
+  "title": "Race Against the Guards",
+  "act": 4,
+  "structure": "MAX_HEAP",
+  "challenge": "HEAP_SORT_RACE",
+  "seed": 26404,
+  "difficulty": 4,
+  "objective": "Complete heap sort within the alarm capacity.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "sortOrder": "ASCENDING",
+  "generation": {
+    "enabled": true,
+    "nodeCount": 10,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

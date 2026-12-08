@@ -1,0 +1,21 @@
+{
+  "id": "4.5",
+  "title": "Final Vault Boss",
+  "act": 4,
+  "structure": "MAX_HEAP",
+  "challenge": "HEAP_SORT_BOSS",
+  "seed": 26805,
+  "difficulty": 5,
+  "objective": "Build a heap, extract all maxima, and finish ascending Heap Sort.",
+  "maxHints": 1,
+  "timeLimit": 0,
+  "sortOrder": "ASCENDING",
+  "allowDuplicates": true,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 12,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

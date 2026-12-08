@@ -1,0 +1,19 @@
+{
+  "id": "1.4",
+  "title": "Where Escape Routes Meet",
+  "act": 1,
+  "structure": "BINARY_TREE",
+  "challenge": "LCA_PATH",
+  "seed": 26104,
+  "difficulty": 4,
+  "objective": "Find the LCA and edge distance between two distant rooms.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "generation": {
+    "enabled": true,
+    "nodeCount": 15,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

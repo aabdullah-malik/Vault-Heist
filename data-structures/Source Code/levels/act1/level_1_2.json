@@ -1,0 +1,20 @@
+{
+  "id": "1.2",
+  "title": "Decode the Blueprint",
+  "act": 1,
+  "structure": "BINARY_TREE",
+  "challenge": "RECONSTRUCTION",
+  "seed": 26102,
+  "difficulty": 2,
+  "objective": "Reconstruct a larger irregular tree from preorder and inorder.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "reconstructionMode": "PREORDER_INORDER",
+  "generation": {
+    "enabled": true,
+    "nodeCount": 13,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

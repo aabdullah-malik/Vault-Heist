@@ -1,0 +1,20 @@
+{
+  "id": "1.1",
+  "title": "Guards Patrol Route",
+  "act": 1,
+  "structure": "BINARY_TREE",
+  "challenge": "TRAVERSAL",
+  "seed": 26101,
+  "difficulty": 1,
+  "objective": "Open chests in inorder traversal across an asymmetric vault.",
+  "maxHints": 2,
+  "timeLimit": 0,
+  "traversalType": "INORDER",
+  "generation": {
+    "enabled": true,
+    "nodeCount": 11,
+    "scenarioCount": 1,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}

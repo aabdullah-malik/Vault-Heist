@@ -1,0 +1,20 @@
+{
+  "id": "3.5",
+  "title": "Boss: Order-Statistic Heist",
+  "act": 3,
+  "structure": "AVL",
+  "challenge": "AVL_ORDER_STATISTICS",
+  "seed": 26305,
+  "difficulty": 5,
+  "objective": "Find the seeded k-th largest treasure using subtree sizes.",
+  "maxHints": 1,
+  "timeLimit": 0,
+  "order": "LARGEST",
+  "generation": {
+    "enabled": true,
+    "nodeCount": 16,
+    "scenarioCount": 4,
+    "minKey": 1,
+    "maxKey": 200
+  }
+}
