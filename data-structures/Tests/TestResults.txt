@@ -1,0 +1,379 @@
+===== BinaryTree =====
+========== BinaryTree Tests ==========
+[PASS] Empty: root is NULL
+[PASS] Empty: node count is 0
+[PASS] Empty: height is 0
+[PASS] Empty: diameter is 0
+[PASS] Empty: preorder is empty
+[PASS] Empty: inorder is empty
+[PASS] Empty: postorder is empty
+[PASS] Empty: iterative preorder is empty
+[PASS] Empty: iterative inorder is empty
+[PASS] Empty: iterative postorder is empty
+[PASS] Empty: level order is empty
+[PASS] Empty: LCA is NULL
+[PASS] Empty: path length is -1
+[PASS] Empty: missing path resets length
+[PASS] Empty: symmetric
+[PASS] Empty: mirror is safe
+[PASS] Single: root value
+[PASS] Single: links are NULL
+[PASS] Single: node count
+[PASS] Single: height is 1
+[PASS] Single: diameter is 0 edges
+[PASS] Single: preorder
+[PASS] Single: inorder
+[PASS] Single: postorder
+[PASS] Single: level order
+[PASS] Single: LCA with same ID
+[PASS] Single: same-node path length
+[PASS] Single: symmetric
+[PASS] Pre+In: root is 10
+[PASS] Pre+In: correct shape and values
+[PASS] Pre+In: child links correct
+[PASS] Pre+In: IDs assigned
+[PASS] Tree: count is 5
+[PASS] Tree: height is 3 nodes
+[PASS] Tree: diameter is 3 edges
+[PASS] Traversal: recursive preorder
+[PASS] Traversal: recursive inorder
+[PASS] Traversal: recursive postorder
+[PASS] Traversal: iterative preorder
+[PASS] Traversal: iterative inorder
+[PASS] Traversal: iterative postorder
+[PASS] Traversal: level order
+[PASS] LCA: siblings 40 and 50 => 20
+[PASS] LCA: 40 and 30 => 10
+[PASS] LCA: ancestor and descendant
+[PASS] Path length: siblings => 2 edges
+[PASS] Path length: 40 to 30 => 3 edges
+[PASS] Path length: parent to child => 1 edge
+[PASS] Path length: same node => 0
+[PASS] Path length: missing ID => -1
+[PASS] Path: root to 50
+[PASS] Path: missing ID resets length
+[PASS] Tree: asymmetric
+[PASS] Mirror: children swapped
+[PASS] Mirror: child links correct
+[PASS] Mirror twice: original preorder restored
+[PASS] Post+In: expected shape
+[PASS] Post+In: correct values
+[PASS] Post+In: child links correct
+[PASS] Post+In: postorder IDs
+[PASS] Post+In: node count
+[PASS] Rebuild: previous tree replaced
+[PASS] Rebuild: size 0 produces empty tree
+[PASS] Comparison: identical trees
+[PASS] Comparison: different values
+[PASS] Comparison: different structure/positions
+[PASS] Comparison: nonempty vs empty
+[PASS] Comparison: two empty trees
+[PASS] Symmetry: mirrored values and structure
+[PASS] Symmetry: mismatched mirror values
+[PASS] Symmetry: one missing mirrored child
+[PASS] Skewed: count is 4
+[PASS] Skewed: height is 4
+[PASS] Skewed: diameter is 3
+[PASS] Skewed: right-only chain
+[PASS] Skewed: end-to-end distance
+[PASS] Insert: into empty tree
+[PASS] Insert: root is 10
+[PASS] Insert: fill level 2
+[PASS] Insert: level order 10 20 30
+[PASS] Insert: left slot first, then right
+[PASS] Insert: level 3 filled left to right
+[PASS] Insert: full tree of height 3
+[PASS] Insert: 60 is left child of 30
+[PASS] Insert: duplicate rejected
+[PASS] Insert: duplicate leaves tree unchanged
+[PASS] Insert: next level starts under 40
+[PASS] Insert: level order has 8 entries
+[PASS] Delete: leaf 60 (the deepest node)
+[PASS] Delete: 60 gone, 30 has no child
+[PASS] Delete: inner node 20
+[PASS] Delete: 50 moved into 20's place
+[PASS] Delete: deepest node unlinked
+[PASS] Delete: root 10
+[PASS] Delete: 40 moved into the root
+[PASS] Delete: missing value returns false
+[PASS] Delete: missing value leaves tree unchanged
+[PASS] Delete: down to one node
+[PASS] Delete: the only node
+[PASS] Delete: tree is empty
+[PASS] Delete: from empty tree returns false
+[PASS] Delete: tree reusable after emptying
+[PASS] Search: empty tree
+[PASS] Search: found deepest value
+[PASS] Search: found root
+[PASS] Search: not found
+[PASS] Search: tree unchanged
+
+========== Summary ==========
+Passed: 107
+Failed: 0
+
+Exit code: 0
+
+===== BST =====
+
+=== Empty tree ===
+[PASS] Empty: root NULL
+[PASS] Empty: count 0
+[PASS] Empty: search NULL
+[PASS] Empty: contains false
+[PASS] Empty: min NULL
+[PASS] Empty: max NULL
+[PASS] Empty: successor NULL
+[PASS] Empty: predecessor NULL
+[PASS] Empty: valid BST
+[PASS] Empty: inorder empty
+[PASS] Empty: remove missing safe
+
+=== Insertion and search ===
+[PASS] Insert: count 10
+[PASS] Insert: root 50
+[PASS] Insert: root key correct
+[PASS] Insert: valid BST
+[PASS] Insert: inorder sorted values
+[PASS] Search: existing deep node
+[PASS] Search: root
+[PASS] Search: absent large value
+[PASS] Search: absent small value
+[PASS] Contains: present
+[PASS] Contains: absent
+[PASS] Min: leftmost
+[PASS] Max: rightmost
+[PASS] IDs: unique and positive
+[PASS] Duplicates: count unchanged
+[PASS] Duplicates: original node retained
+
+=== Successor and predecessor ===
+[PASS] Successor: minimum of right subtree
+[PASS] Successor: climb multiple ancestors
+[PASS] Successor: climb from right child
+[PASS] Successor: immediate ancestor
+[PASS] Successor: root with right subtree
+[PASS] Successor: maximum has none
+[PASS] Successor: missing value NULL
+[PASS] Predecessor: maximum of left subtree
+[PASS] Predecessor: climb from left child
+[PASS] Predecessor: climb multiple ancestors
+[PASS] Predecessor: immediate ancestor
+[PASS] Predecessor: root with left subtree
+[PASS] Predecessor: minimum has none
+[PASS] Predecessor: missing value NULL
+
+=== Deletion cases ===
+[PASS] Delete: missing value unchanged
+[PASS] Delete: leaf
+[PASS] Delete leaf: BST valid
+[PASS] Delete: one right child
+[PASS] Delete right child: promoted
+[PASS] Delete right child: BST valid
+[PASS] Delete: two children
+[PASS] Delete two children: BST valid
+[PASS] Delete: correct inorder after three cases
+[PASS] Delete: root with two children
+[PASS] Delete root: successor value replaces root
+[PASS] Delete root: BST valid
+[PASS] Delete: remove all nodes
+[PASS] Delete: empty result valid
+
+=== Root and single-child cases ===
+[PASS] Root: delete only node
+[PASS] Root: insert after emptying
+[PASS] Root: promote left child
+[PASS] Root: promoted left child has no children
+[PASS] Root: promote right child
+[PASS] Root: promoted right child has no children
+[PASS] Nonroot: promote left child
+[PASS] Nonroot: left promotion keeps BST valid
+[PASS] Nonroot: promote right child
+[PASS] Nonroot: right promotion keeps BST valid
+
+=== Special cases ===
+[PASS] Boundary: INT_MIN and INT_MAX accepted
+[PASS] Boundary: minimum
+[PASS] Boundary: maximum
+[PASS] Boundary: inorder
+[PASS] Skewed right: insert 40
+[PASS] Skewed right: successor
+[PASS] Skewed right: predecessor
+[PASS] Skewed right: delete all
+[PASS] Skewed left: insert 40
+[PASS] Skewed left: delete all
+
+=== Validation and identity ===
+[PASS] Identity: two-child deletion preserves root address
+[PASS] Identity: two-child deletion preserves root ID
+[PASS] Identity: successor value copied
+[PASS] Identity: BST valid after successor deletion
+[PASS] Identity: surviving node IDs unique
+[PASS] Validation: detects wrong value in left subtree
+[PASS] Validation: valid again after restore
+[PASS] Validation: detects deep ancestor-bound violation
+[PASS] Validation: deep value restored
+
+================================
+PASSED: 84
+FAILED: 0
+TOTAL:  84
+================================
+
+Exit code: 0
+
+===== AVL =====
+========== AVL TEST SUITE ==========
+
+=== FOUR INSERTION ROTATIONS ===
+[PASS] LL
+[PASS] RR
+[PASS] LR
+[PASS] RL
+
+=== EMPTY / SINGLE NODE ===
+[PASS] Empty tree root, height and count
+[PASS] Empty tree valid
+[PASS] Empty tree queries
+[PASS] Empty tree kthLargest invalid ranks
+[PASS] Deleting from empty tree
+[PASS] Single node metadata
+[PASS] Single node kthLargest(1)
+[PASS] Duplicate insertion ignored
+[PASS] Delete last node
+
+=== SEARCH / TRAVERSAL / ORDER STATISTICS ===
+[PASS] Inorder sorted
+[PASS] Count, height, size and balance
+[PASS] Minimum and maximum
+[PASS] Search present and missing
+[PASS] All 7 kthLargest ranks
+[PASS] Out-of-range kthLargest
+[PASS] Duplicate does not replace existing node
+
+=== DELETION CASES ===
+[PASS] Delete leaf
+[PASS] Delete node with one child
+[PASS] Delete node with two children
+[PASS] Delete nonexistent key
+[PASS] Two-child deletion copies successor key/treasure, preserves node ID
+[PASS] Deletion causing AVL rebalancing
+
+=== INTEGER BOUNDARIES ===
+[PASS] INT_MIN and INT_MAX BST bounds
+[PASS] Extreme values kthLargest
+[PASS] Delete extreme values
+
+=== DETERMINISTIC STRESS TEST ===
+[PASS] 2000 mixed inserts/deletes, independent AVL validation and all ranks
+
+=== ROTATION EVENTS ===
+[PASS] Insert 30,20,10 records ROTATE LL at 30
+[PASS] Insert 10,20,30 records ROTATE RR at 10
+[PASS] Insert 30,10,20 records ROTATE LR at 30
+[PASS] Insert 10,30,20 records ROTATE RL at 10
+[PASS] BALANCE_ALERT (key 30, balance 2) comes before the ROTATE
+[PASS] describe() gives "ROTATE LL at 30"
+[PASS] Insert 20,10,30 records no ROTATE
+[PASS] Delete 30 records ROTATE LL at 20 with c = 2 (delete)
+[PASS] Delete 28 records two ROTATE events
+[PASS] Two rotations in order: LL at 34, then RR at 37, both c = 2
+[PASS] Recording off records nothing
+[PASS] Recording can be turned back on
+
+========== RESULTS ==========
+Passed: 42
+Failed: 0
+
+Exit code: 0
+
+===== MaxHeap =====
+=== Index arithmetic ===
+=== Build Max Heap ===
+=== Insert and extract ===
+=== Heapify ===
+=== Heap Sort ===
+=== Player moves ===
+=== Events ===
+=== Complexity checks ===
+  build n=10000: 18849 comparisons
+  heap sort n=10000: 235283 comparisons, 124080 swaps
+
+Passed: 51
+Failed: 0
+
+Exit code: 0
+
+===== Leaderboard =====
+========== Leaderboard Tests ==========
+Temp folder: obj
+
+=== EMPTY BOARD ===
+[PASS] Empty: size is 0
+[PASS] Empty: any positive score would be rank 1
+
+=== SCORE OF 0 ===
+[PASS] rankFor(0) = -1 even on an empty board
+[PASS] addScore rejects a score of 0
+[PASS] Negative scores are rejected too
+[PASS] Score of 0 rejected on a board with free places
+[PASS] A score of 1 is accepted
+
+=== OUT-OF-ORDER ADDS ===
+[PASS] Scores come back highest first
+[PASS] Name, seconds and rounds move with their score
+[PASS] Lowest score is last
+
+=== TIES ===
+[PASS] Equal scores: older entry stays above
+[PASS] rankFor an equal score goes below the existing ones
+[PASS] Three equal scores keep their insertion order
+
+=== FULL BOARD ===
+[PASS] Ten entries fill the board
+[PASS] 11th score rejected when lower than the last
+[PASS] 11th score equal to the last is rejected (not higher)
+[PASS] 11th score accepted when higher than the last
+[PASS] Last entry (100) pushed out
+[PASS] A new top score pushes the rest down one place
+
+=== RANKFOR ===
+[PASS] rankFor above the top = 1
+[PASS] rankFor between 1000 and 900 = 2
+[PASS] rankFor equal to 900 = 3 (below the older 900)
+[PASS] rankFor just above the last = 10
+[PASS] rankFor too low on a full board = -1
+[PASS] rankFor on a board with space: below the last = next free rank
+
+=== NAME CLEANUP ===
+[PASS] Spaces trimmed at both ends
+[PASS] Symbols removed, digits kept
+[PASS] Inner space kept
+[PASS] Empty name becomes Thief
+[PASS] Only spaces becomes Thief
+[PASS] Only symbols becomes Thief
+[PASS] Cut to 12 characters
+[PASS] Cut does not leave a trailing space
+[PASS] The file separator | is removed
+[PASS] addScore stores the cleaned name
+
+=== SAVE / LOAD ===
+[PASS] save() writes the file
+[PASS] load() reads it back
+[PASS] Round trip keeps every field and the order (tie order too)
+[PASS] File line format is name|score|seconds|rounds
+
+=== BROKEN LINES ===
+[PASS] Only the 3 valid lines are loaded, in order
+[PASS] CR removed and an empty name becomes Thief
+
+=== MISSING FILE ===
+[PASS] Missing file: load() returns false and the board is empty
+
+========== Summary ==========
+Passed: 42
+Failed: 0
+
+Exit code: 0
+
+OVERALL: 326 passed, 0 failed (five suites).
