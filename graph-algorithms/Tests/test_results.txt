@@ -1,0 +1,172 @@
+BFS
+  PASS: connected: visits all 5 vertices
+  PASS: connected: start is first
+  PASS: connected: farthest vertex is last
+  PASS: connected: start has no parent
+  PASS: connected: D reached first through B (queue order)
+  PASS: connected: queue empty at the end
+  PASS: connected: state completed and successful
+  PASS: connected: every vertex visited exactly once
+  PASS: connected: parent links are real edges
+  PASS: connected: path A to E has the minimum edge count (3)
+  PASS: disconnected: only start's component is visited
+  PASS: disconnected: unreachable vertex stays unvisited
+  PASS: disconnected: unreachable vertex has no parent
+  PASS: single vertex: visits only itself
+  PASS: directed: vertex with only an incoming edge is not reached
+  PASS: invalid start: reports failure, visits nothing
+  PASS: invalid start: traversal getter returns -1
+DFS
+  PASS: connected: visits all 5 vertices
+  PASS: connected: goes deep first (A, B, D)
+  PASS: connected: after D's branch it reaches C then E
+  PASS: connected: parents follow the DFS tree (D from B, C from D)
+  PASS: connected: start has no parent
+  PASS: connected: stack empty at the end
+  PASS: connected: state completed
+  PASS: connected: every vertex visited exactly once
+  PASS: connected: parent links are real edges
+  PASS: path: visits A, B, C, D in order
+  PASS: disconnected: only start's component is visited
+  PASS: disconnected: unreachable vertex stays unvisited
+  PASS: single vertex: visits only itself
+  PASS: directed: vertex with only an incoming edge is not reached
+  PASS: triangle: back edge marked rejected
+  PASS: triangle: tree edges marked accepted
+  PASS: invalid start: reports failure, visits nothing
+  PASS: invalid start: traversal getter returns -1
+  PASS: random: visits exactly the vertices reachable from start (60 graphs)
+  PASS: random: parent links form a tree (reachable - 1 links)
+ConnectedComponents
+  PASS: multiple: 3 components
+  PASS: multiple: A and C share a component
+  PASS: multiple: A and D differ
+  PASS: multiple: isolated F has its own component
+  PASS: multiple: state completed
+  PASS: connected: 1 component
+  PASS: no edges: each vertex is a component
+  PASS: empty graph: 0 components
+  PASS: empty graph: component lookup returns -1
+  PASS: random: 40 graphs agree with an independent count and grouping
+CycleDetection
+  PASS: tree: no cycle
+  PASS: tree: no conflict edge
+  PASS: tree: state completed
+  PASS: triangle: cycle found
+  PASS: triangle: conflict edge is a real edge
+  PASS: triangle: conflict edge marked rejected
+  PASS: second component: cycle found after a cycle-free component
+  PASS: parallel edges: counted as a cycle
+  PASS: self loop: counted as a cycle
+  PASS: forest: no cycle
+  PASS: empty graph: no cycle
+  PASS: random: 60 graphs agree with the E > V - C rule
+BellmanFord
+  PASS: negative edge: no negative cycle reported
+  PASS: negative edge: source distance 0
+  PASS: negative edge: A to B is 2 (through C)
+  PASS: negative edge: A to C is 5
+  PASS: negative edge: A to D is 4
+  PASS: negative edge: path weight equals distance
+  PASS: negative edge: pass count within V-1
+  PASS: negative edge: state completed
+  PASS: reachable negative cycle: detected
+  PASS: reachable negative cycle: offending edge marked rejected
+  PASS: unreachable negative cycle: not reported
+  PASS: unreachable negative cycle: reachable part is correct
+  PASS: unreachable negative cycle: unreachable vertex stays INF
+  PASS: same cycle with source inside it: detected
+  PASS: positive weights: shortest distances 5 and 6
+  PASS: zero-weight edge handled
+  PASS: negative undirected edge: reported as a negative cycle
+  PASS: invalid source: reports failure
+  PASS: random: negative-cycle answer matches Floyd-Warshall (80 graphs)
+  PASS: random: distances match Floyd-Warshall
+  PASS: random: reconstructed paths have the reported weight
+  PASS: random: the random set contained negative-cycle cases
+Prim
+  PASS: connected: total cost 8
+  PASS: connected: V-1 edges selected
+  PASS: connected: first edge added is the cheapest (A-C)
+  PASS: connected: state completed
+  PASS: connected: selected edges are acyclic
+  PASS: connected: same total cost from every start vertex
+  PASS: equal weights: 3 edges, cost 9
+  PASS: negative weights: cost -1
+  PASS: disconnected: only start's component is spanned
+  PASS: disconnected: unreachable vertex key stays INF
+  PASS: disconnected: message says the graph is not connected
+  PASS: single vertex: empty tree, cost 0
+  PASS: invalid start: reports failure
+  PASS: random: total cost equals Kruskal's (60 graphs)
+  PASS: random: V-1 edges, acyclic, inside start's component
+Bipartite
+  PASS: tree: bipartite
+  PASS: tree: neighbours differ in colour
+  PASS: tree: queue empty at the end
+  PASS: tree: state completed
+  PASS: even cycle: bipartite
+  PASS: even cycle: no conflict edge
+  PASS: odd cycle: not bipartite
+  PASS: odd cycle: conflict edge reported
+  PASS: odd cycle: conflict edge ends share a colour
+  PASS: odd cycle: conflict edge marked rejected
+  PASS: second component: odd cycle found after a bipartite component
+  PASS: self loop: not bipartite
+  PASS: no edges: bipartite
+  PASS: empty graph: bipartite
+  PASS: random: answer matches brute force over all colourings (80 graphs)
+  PASS: random: no edge joins two vertices of the same colour
+LowLink
+  PASS: path: all 3 edges are bridges
+  PASS: path: bridge edge marked in state
+  PASS: path: state completed
+  PASS: path: B and C are articulation points, A and D are not
+  PASS: cycle: no bridges
+  PASS: cycle: no articulation points
+  PASS: two triangles: joining edge is a bridge
+  PASS: two triangles: it is the only bridge
+  PASS: two triangles: C and D are articulation points
+  PASS: star: centre (DFS root) is an articulation point
+  PASS: star: leaf is not
+  PASS: single edge: neither end is an articulation point
+  PASS: parallel edges: the pair is not a bridge, the other edge is
+  PASS: disconnected: bridges found in every component
+  PASS: disconnected: second component was visited
+  PASS: triangle: discovery numbers 1, 2, 3
+  PASS: triangle: all low values are 1
+  PASS: brute force agrees on path
+  PASS: brute force agrees on cycle
+  PASS: brute force agrees on two triangles
+  PASS: brute force agrees on star
+  PASS: brute force agrees on parallel edges
+  PASS: brute force agrees on disconnected graph
+  PASS: random: 120 graphs agree with remove-and-recount (bridges and cut vertices)
+Dijkstra
+  PASS: source distance 0
+  PASS: shortest distance B = 2
+  PASS: unreachable D = INF
+  PASS: parent edges reconstruct shortest path
+  PASS: negative weight rejected
+Kruskal
+  PASS: equal weights: MST cost 4
+  PASS: V-1 acyclic edges form spanning tree
+  PASS: selected edge weights match cost
+  PASS: Prim and Kruskal agree
+  PASS: disconnected: two-component forest
+TopologicalSort
+  PASS: DAG: every edge respects order
+  PASS: directed cycle detected
+EdmondsKarp
+  PASS: expected maximum flow 5
+  PASS: capacity constraints
+  PASS: flow conservation
+  PASS: source and sink balance
+  PASS: maximum flow equals minimum cut
+  PASS: expected maximum flow 3
+  PASS: capacity constraints
+  PASS: flow conservation
+  PASS: source and sink balance
+  PASS: maximum flow equals minimum cut
+
+Passed: 158  Failed: 0
